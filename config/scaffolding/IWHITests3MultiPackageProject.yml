@@ -2,8 +2,8 @@ version: "1.0"
 info:
   model: int-scaffold
 packages:
-- name: IWHITests3MultiPackageProject
+- name: IWHITests3MultiPackageProject_package1
   gitServerName: github_fabien
-  gitUrl: https://github.com/fabien-sanglier-ibm
+  gitUrl: https://github.com/fabien-sanglier-ibm/IWHITests3MultiPackageProject
   gitUsername: fabien-sanglier-ibm
   gitBranch: main
